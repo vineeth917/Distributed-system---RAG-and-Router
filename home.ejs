@@ -1,0 +1,16 @@
+<div class="row justify-content-center">
+  <div class="col-md-8 col-lg-6">
+    <div class="card shadow-sm">
+      <div class="card-body p-4">
+        <h1 class="h4 mb-3">Welcome to the Department of Applied Data Science (SJSU)</h1>
+        <p class="text-secondary">This demo shows a session-based auth flow with protected routes.</p>
+        <% if (!user) { %>
+          <a href="/login" class="btn btn-primary">Log in</a>
+        <% } else { %>
+          <a href="/dashboard" class="btn btn-success me-2">Go to Dashboard</a>
+          <a href="/logout" class="btn btn-outline-danger">Log out</a>
+        <% } %>
+      </div>
+    </div>
+  </div>
+</div>
